@@ -1,0 +1,15 @@
+# --- 个人信息：不上传 ---
+config.json
+.env
+all_keys.json
+
+# --- 日报输出 ---
+reports/
+*.html
+
+# --- 日志和缓存 ---
+*.log
+.wx-cli-cache/
+decrypted/
+__pycache__/
+*.pyc

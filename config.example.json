@@ -1,0 +1,12 @@
+{
+  "model": "deepseek-chat",
+  "api_base": "https://api.deepseek.com",
+  "max_tokens": 8192,
+  "max_messages_per_batch": 350,
+  "timezone": "Asia/Shanghai",
+  "wx_cli_path": "wx-cli.exe",
+  "report_dir": "reports",
+  "desktop_backup": false,
+  "log_file": "wechat_daily_report.log",
+  "groups": ["请修改为你的群名"]
+}
