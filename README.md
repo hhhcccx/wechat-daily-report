@@ -45,7 +45,7 @@
 | 条件 | 说明 | 获取方式 |
 |------|------|---------|
 | Windows | 仅支持 Windows（依赖 wx-cli） | — |
-| 微信 PC 版 **4.1.1.19** | ⚠️ 必须特定版本，新版不兼容 | [点此下载](https://github.com/tom-snow/wechat-windows-versions/releases) |
+| 微信 PC 版 **4.1.1.19** | ⚠️ 必须特定版本，新版不兼容 | [点此下载](https://github.com/iibob/wechat-win-archive/releases/tag/v4.1.1.19) |
 | Python 3.10+ | 运行脚本 | [python.org](https://www.python.org/downloads/) |
 | DeepSeek API Key | AI 摘要接口 | [platform.deepseek.com](https://platform.deepseek.com/) |
 

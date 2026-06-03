@@ -16,7 +16,7 @@
 ### 前置条件
 
 1. Windows 系统（目前仅支持 Windows）
-2. 微信 PC 版 **4.1.1.19**（[点此下载](https://github.com/tom-snow/wechat-windows-versions/releases)）
+2. 微信 PC 版 **4.1.1.19**（[点此下载](https://github.com/iibob/wechat-win-archive/releases/tag/v4.1.1.19)）
    - ⚠️ 新版微信不兼容，不要升级！
    - 安装后关闭自动更新
 3. Python 3.10+
